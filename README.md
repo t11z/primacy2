@@ -94,7 +94,7 @@ for downward thrust.
 ## 🛰️ Host a sector
 
 ```sh
-git clone https://github.com/nullthrone/primacy2.git
+git clone https://github.com/t11z/primacy2.git
 cd primacy2
 npm install
 npm start
