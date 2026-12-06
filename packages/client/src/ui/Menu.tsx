@@ -175,7 +175,7 @@ export function StartScreen({ api, audio }: { api: GameApi; audio: GameAudio }) 
         {tab === 'settings' && <Settings audio={audio} onBindings={() => setBindings(true)} />}
         {tab === 'controls' && <Controls />}
         <p class="dim small">
-          {t('menu.licence')} · <a href="https://github.com/nullthrone/primacy2" target="_blank" rel="noreferrer">{t('menu.source')}</a>
+          {t('menu.licence')} · <a href="https://github.com/t11z/primacy2" target="_blank" rel="noreferrer">{t('menu.source')}</a>
         </p>
       </form>
     </div>

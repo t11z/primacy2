@@ -15,7 +15,7 @@ this file when the step is done;
 
 - Work on feature branches that are merged into `main` early, each session in a git worktree of
   its own. His word of 2026-11-18, after he had merged pull request 1
-  (https://github.com/nullthrone/primacy2/pull/1, which brought `main` from the licence alone to the
+  (https://github.com/t11z/primacy2/pull/1, which brought `main` from the licence alone to the
   whole work): "Wir arbeiten ab jetzt mit Feature Branches und mergen früh in main und arbeiten
   hier lokal in Worktrees". The rules are in `docs/ROADMAP.md`, section 5. In short: a small branch
   cut from `main` per piece of work, a pull request as soon as it is green by itself, and the
